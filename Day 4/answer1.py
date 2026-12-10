@@ -32,6 +32,5 @@ def is_match(pattern, barcode):
 
 
 if __name__ == "__main__":
-    print(is_match("r", "???????"))
     with open("input.txt", "r") as file:
         main(file)
